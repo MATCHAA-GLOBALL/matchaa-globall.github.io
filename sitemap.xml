@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://matchaaglobal.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/index-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/index-tr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/index-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/company.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/company.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/company-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/company-tr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/company.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/company-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/services-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/services-tr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/services-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/products.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/products.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/products-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/products-tr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/products.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/products-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/process.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/process.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/process-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/process-tr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/process.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/process-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/contact-tr.html"/>
+  </url>
+  <url>
+    <loc>https://matchaaglobal.com/contact-tr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matchaaglobal.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://matchaaglobal.com/contact-tr.html"/>
+  </url>
+</urlset>
